@@ -1,38 +1,53 @@
 # Hi, I'm Aman 👋
 
-### Aspiring Data Analyst | SQL • Excel • Power BI • Tableau
+**Aspiring Data Analyst | SQL • Advanced Excel • Power BI • Tableau**
 
-I’m building practical skills in data analytics and business intelligence. I enjoy exploring datasets, finding useful business insights, and presenting results through clear dashboards and reports.
+I am an entry-level data analytics learner building practical skills through hands-on projects. I enjoy cleaning data, analysing business performance, writing SQL queries, and presenting findings through clear dashboards.
 
-- 🎯 Interested in entry-level **Data Analyst, MIS/Reporting Analyst, and Analyst Intern** opportunities.
-- 📊 Practising data cleaning, KPI reporting, SQL analysis, and dashboard development.
-- 🌱 Continuously improving my analytical and technical skills.
+- 🎯 Open to **Data Analyst Intern, Junior Data Analyst, MIS Executive, and Reporting Analyst** opportunities.
+- 📊 Interested in data cleaning, KPI reporting, business analysis, and dashboard development.
+- 📍 Based in India | Open to suitable entry-level opportunities.
 
 ## Skills
 
-| Area | Skills |
+| Category | Skills |
 |---|---|
-| Data Analysis | Advanced Excel, SQL (MySQL), Statistics |
-| Data Visualization | Power BI, Tableau |
+| Data Analysis | Advanced Excel, MySQL, Statistics, Data Cleaning |
+| Business Intelligence | Power BI, Tableau, KPI Reporting, Dashboard Design |
 | Programming | Python Basics |
 | Emerging Technologies | Machine Learning Basics, Generative AI |
 
 ## Featured Projects
 
-### 🍕 [Pizza Sales Analysis](https://github.com/amansheikh0288-web/Pizza-sales-analysis)
-Sales analysis using MySQL, Excel, and Power BI. Includes business KPIs, product performance analysis, peak-hour trends, SQL queries, and an interactive dashboard.
+### 🍕 Pizza Sales Analysis
+An end-to-end sales analysis project using MySQL, Excel, and Power BI. Includes a cleaned dataset, SQL analysis queries, business KPIs, product performance, and peak-hour trends.
 
-### 💻 [Personal Portfolio Website](https://amansheikh0288-web.github.io/portfolio/)
-My live portfolio website, with source code available in the [portfolio repository](https://github.com/amansheikh0288-web/portfolio).
+[View project repository](https://github.com/amansheikh0288-web/Pizza-sales-analysis)
 
-### 📚 [Kashipur Library Website](https://github.com/amansheikh0288-web/Kashipur-Library.web)
-A website project created to present library information and make key links easy to access.
+### 💻 Personal Portfolio Website
+A responsive personal portfolio website built with HTML, CSS, and JavaScript.
 
-## Connect With Me
+[View source code](https://github.com/amansheikh0288-web/portfolio)
+
+### 📚 Kashipur Library Website
+A responsive website project presenting library information and useful visitor links.
+
+[View project repository](https://github.com/amansheikh0288-web/Kashipur-Library.web)
+
+## Learning & Training
+
+**Data Analytics Training — PW Skills**
+
+Topics covered: Advanced Excel, SQL, Power BI, Tableau, and Statistics.
+
+Additional learning: Python Basics, Machine Learning Basics, and Generative AI.
+
+## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/mr-aman-1bb7142a2)
+- [Email](mailto:amansheikh0288@gmail.com)
 - [GitHub](https://github.com/amansheikh0288-web)
 
 ---
 
-*I believe in learning by building practical projects and improving one step at a time.*
+*I believe in learning by building practical projects and improving through consistent practice.*
