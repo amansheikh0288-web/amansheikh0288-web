@@ -1,38 +1,57 @@
-# Hi, I'm Aman 👋
+# Hi, I'm Aman Sheikh 👋
 
-**Aspiring Data Analyst | SQL • Advanced Excel • Power BI • Tableau**
+<p align="center">
+  <strong>Aspiring Data Analyst</strong> • SQL • Advanced Excel • Power BI • Tableau
+</p>
 
-I am an entry-level data analytics learner building practical skills through hands-on projects. I enjoy cleaning data, analysing business performance, writing SQL queries, and presenting findings through clear dashboards.
+I turn raw data into clear insights and practical business decisions. I build end-to-end analysis projects, interactive dashboards, and responsive web experiences.
 
-- 🎯 Open to **Data Analyst Intern, Junior Data Analyst, MIS Executive, and Reporting Analyst** opportunities.
-- 📊 Interested in data cleaning, KPI reporting, business analysis, and dashboard development.
-- 📍 Based in India | Open to suitable entry-level opportunities.
+<p align="left">
+  <a href="https://github.com/amansheikh0288-web/Pizza-sales-analysis"><img src="https://img.shields.io/badge/Project-Pizza%20Sales%20Analysis-ef6c00?style=for-the-badge" alt="Pizza Sales Analysis"></a>
+  <a href="https://github.com/amansheikh0288-web/portfolio"><img src="https://img.shields.io/badge/Website-Portfolio-2563eb?style=for-the-badge" alt="Portfolio Website"></a>
+  <a href="https://github.com/amansheikh0288-web/Kashipur-Library.web"><img src="https://img.shields.io/badge/Website-Kashipur%20Library-16a34a?style=for-the-badge" alt="Kashipur Library"></a>
+</p>
 
-## Skills
+## 🎯 Career Focus
 
-| Category | Skills |
-|---|---|
-| Data Analysis | Advanced Excel, MySQL, Statistics, Data Cleaning |
-| Business Intelligence | Power BI, Tableau, KPI Reporting, Dashboard Design |
-| Programming | Python Basics |
-| Emerging Technologies | Machine Learning Basics, Generative AI |
+- Data Analyst Intern
+- Junior Data Analyst
+- MIS Executive
+- Reporting Analyst
 
-## Featured Projects
+## 🛠️ Tech Stack
 
-### 🍕 Pizza Sales Analysis
-An end-to-end sales analysis project using MySQL, Excel, and Power BI. Includes a cleaned dataset, SQL analysis queries, business KPIs, product performance, and peak-hour trends.
+| Data & Analytics | Business Intelligence | Development | Fundamentals |
+|---|---|---|---|
+| MySQL · SQL | Power BI | HTML · CSS · JavaScript | Statistics |
+| Advanced Excel | Tableau | Python Basics | Data Cleaning |
+| KPI Reporting | Dashboard Design | Git & GitHub | Machine Learning Basics |
 
-[View project repository](https://github.com/amansheikh0288-web/Pizza-sales-analysis)
+## 🚀 Featured Projects
 
-### 💻 Personal Portfolio Website
-A responsive personal portfolio website built with HTML, CSS, and JavaScript.
+| Project | Description | Technology |
+|---|---|---|
+| [Pizza Sales Analysis](https://github.com/amansheikh0288-web/Pizza-sales-analysis) | Sales trends, KPI reporting, product performance, and peak-order analysis | SQL, Excel, Power BI |
+| [Personal Portfolio](https://github.com/amansheikh0288-web/portfolio) | Responsive portfolio for projects, skills, and contact information | HTML, CSS, JavaScript |
+| [Kashipur Library](https://github.com/amansheikh0288-web/Kashipur-Library.web) | Responsive library website with useful visitor information | HTML, CSS, JavaScript |
+| [Aman Digital Studio](https://github.com/amansheikh0288-web/Aman-Digital-Studio-Web.-) | Digital studio website concept for Kashipur | HTML, CSS, JavaScript |
 
-[View source code](https://github.com/amansheikh0288-web/portfolio)
+## 📈 GitHub Activity
 
-### 📚 Kashipur Library Website
-A responsive website project presenting library information and useful visitor links.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=amansheikh0288-web&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amansheikh0288-web&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+</p>
 
-[View project repository](https://github.com/amansheikh0288-web/Kashipur-Library.web)
+## 🤝 Let's Connect
+
+- Explore my [GitHub repositories](https://github.com/amansheikh0288-web?tab=repositories)
+- Open to entry-level data analytics opportunities
+- Available for learning-focused collaboration and project feedback
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:ef6c00&height=100&section=footer" alt="Footer">
+</p>
 
 ## Learning & Training
 
