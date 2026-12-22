@@ -31,8 +31,8 @@
 | Project | What it shows | Tools |
 |---|---|---|
 | 🍕 [Pizza Sales Analysis](https://github.com/amansheikh0288-web/Pizza-sales-analysis) | One year of sales data (48,620 rows): $817,860 revenue, 21,350 orders, best/worst sellers, peak-hour analysis | MySQL · Excel · Power BI |
-| 📊 [SQL Sales Analysis](https://github.com/amansheikh0288-web/sql-sales-analysis) | 3,263 sample restaurant orders: channel comparison, repeat customers, weekend demand *(sample data)* | SQL |
-| 📈 [Sales Dashboard Sample](https://github.com/amansheikh0288-web/sales-dashboard-sample) | Monthly KPI dashboard with trends, category/region split and analyst notes *(sample data)* | HTML · CSS · JS |
+| 📊 **SQL Sales Analysis** | 3,263 sample restaurant orders: channel comparison, repeat customers, weekend demand *(sample data — files available on request)* | SQL |
+| 📈 **Sales Dashboard Sample** | Monthly KPI dashboard with trends, category/region split and analyst notes *(sample data — files available on request)* | HTML · CSS · JS |
 | 🌐 [Personal Portfolio](https://github.com/amansheikh0288-web/portfolio) | Responsive portfolio website | HTML · CSS · JS |
 | 📚 [Kashipur Library Website](https://github.com/amansheikh0288-web/Kashipur-Library.web) | Website for a local library in Kashipur | HTML · CSS · JS |
 | 🚀 [Aman Digital Studio Website](https://github.com/amansheikh0288-web/Aman-Digital-Studio-Web.-) | Studio website — services and work showcase | HTML · CSS · JS |
