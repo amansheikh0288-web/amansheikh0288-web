@@ -31,6 +31,7 @@
 | Project | What it shows | Tools |
 |---|---|---|
 | 🍕 [Pizza Sales Analysis](https://github.com/amansheikh0288-web/Pizza-sales-analysis) | One year of sales data (48,620 rows): $817,860 revenue, 21,350 orders, best/worst sellers, peak-hour analysis | MySQL · Excel · Power BI |
+| ☕ **Cafe & Restaurant Sales Dashboard** | Six months of cafe sales (7,087 orders, ₹44.97 L): peak-hour analysis, best sellers, 60% repeat customers, monthly trend *(sample data — files available on request)* | SQL · Excel · HTML |
 | 📊 **SQL Sales Analysis** | 3,263 sample restaurant orders: channel comparison, repeat customers, weekend demand *(sample data — files available on request)* | SQL |
 | 📈 **Sales Dashboard Sample** | Monthly KPI dashboard with trends, category/region split and analyst notes *(sample data — files available on request)* | HTML · CSS · JS |
 | 🌐 [Personal Portfolio](https://github.com/amansheikh0288-web/portfolio) | Responsive portfolio website | HTML · CSS · JS |
